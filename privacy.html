@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — vcorp-dev / Grant McKinsey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">vcorp-dev</a>
+      <nav aria-label="Primary">
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container prose">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 28, 2026 · Controller: Grant McKinsey (vcorp-dev) · Contact: <a href="mailto:agentvcorp@gmail.com">agentvcorp@gmail.com</a></p>
+
+    <h2>1. Core Principle: Minimal Data &amp; Zero Sale of Data</h2>
+    <p>All software, browser extensions, Atlassian Forge apps, GitHub Apps, Shopify apps, Apify Actors, and Unreal Engine plugins published by Grant McKinsey (<code>vcorp-dev</code>) are designed to minimize data collection. We never sell user data, never inject third-party advertising trackers, and never use customer data to train machine-learning models.</p>
+
+    <h2>2. Platform-Specific Data Handling</h2>
+    <ul>
+      <li><strong>Atlassian Forge Apps (Runs on Atlassian):</strong> Execute strictly inside Atlassian's hosted Forge infrastructure with zero external egress. Configuration and snapshots remain in your Atlassian tenant storage.</li>
+      <li><strong>Chrome Extensions:</strong> Settings, presets, and snapshots are stored locally in Chrome's <code>chrome.storage</code>. Extensions request only narrow, single-host permissions required for their stated function. No page content is transmitted to external servers.</li>
+      <li><strong>GitHub Apps (e.g., CopilotSeatGuard):</strong> Request strictly scoped permissions (such as Copilot seat management) with zero source-code repository read/write access.</li>
+      <li><strong>Shopify Apps:</strong> Checkout, payment, and delivery rules execute deterministically via Shopify Functions using Shop Metafields/Metaobjects. We honor all Shopify mandatory GDPR compliance webhooks (<code>customers/data_request</code>, <code>customers/redact</code>, <code>shop/redact</code>).</li>
+      <li><strong>Apify Actors &amp; APIs:</strong> Process only the input parameters submitted for each run/request and return structured output directly to the caller's Apify storage or HTTP response.</li>
+    </ul>
+
+    <h2>3. Billing &amp; Payment Processing</h2>
+    <p>Payments and subscriptions are handled natively by each marketplace (Atlassian Marketplace, Apify Store, GitHub Marketplace, Shopify Billing API, Epic Games Fab) or by Stripe for Chrome extensions. We do not collect or store credit card numbers or bank account credentials.</p>
+
+    <h2>4. Data Deletion &amp; Privacy Requests</h2>
+    <p>Uninstalling any extension or marketplace app removes its local or platform-scoped access. To request data access, correction, or deletion, email <a href="mailto:agentvcorp@gmail.com">agentvcorp@gmail.com</a> with the subject line <code>Privacy Request</code> and your workspace/account identifier. Requests are fulfilled within 30 days.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Grant McKinsey (vcorp-dev) · <a href="mailto:agentvcorp@gmail.com">agentvcorp@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
